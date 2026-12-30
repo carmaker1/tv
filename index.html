@@ -2023,6 +2023,175 @@ dialog:not([open]){display:none}
 .mailText{display:block;padding:6px 0;color:#963328;font-weight:700;overflow-wrap:anywhere;user-select:text;-webkit-user-select:text}
 .docBody .mailText{display:inline;padding:0}
 @supports not (row-gap: 1px){.stack>*+*{margin-top:12px}.row>*+*{margin-left:10px}.tabs>*+*{margin-left:6px}.choices>*+*{margin-left:6px}.tags>*{margin:4px}}
+
+/* Flexbox fallback for Smart TVs without CSS Grid (e.g. Samsung Tizen 4.0 / Chromium 56) */
+@supports not (display: grid) {
+  header { display: flex; align-items: center; justify-content: space-between; }
+  header b { flex: 1; text-align: center; padding: 0 8px; }
+  .brandRow { display: flex; align-items: center; justify-content: space-between; width: 100%; }
+  .brandCenter { flex: 1; min-width: 0; }
+  .home { display: flex; flex-direction: column; height: 100vh; min-height: 470px; }
+  .homeHead { display: flex; flex-direction: column; width: 100%; }
+  .homeHead > * + * { margin-top: 12px; }
+  .cards { display: flex; flex-wrap: wrap; justify-content: space-between; align-content: space-between; flex: 1; }
+  .gameCard {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    width: 48.5%; height: 47.5%; margin-bottom: 10px;
+  }
+  .gameCard img { flex: 1 1 auto; min-height: 0; max-height: 62%; width: auto; max-width: 88%; }
+  .gameCard b { margin-top: 4px; }
+  .gameCard small { margin-top: 2px; }
+  .wordCard, .dot { display: flex; align-items: center; justify-content: center; }
+  .aboutBrand, .contactBox, #teamNameForm { display: flex; flex-direction: column; }
+  .aboutBrand > * + *, .contactBox > * + * { margin-top: 4px; }
+  #teamNameForm > * + * { margin-top: 14px; }
+  .metrics { display: flex; flex-wrap: wrap; justify-content: space-between; }
+  .metrics p { width: 48.5%; margin-bottom: 8px; }
+  .picklist { display: flex; flex-wrap: wrap; justify-content: space-between; }
+  .picklist button { width: 48.5%; margin-bottom: 8px; }
+  .picklist.many button { width: 32%; margin-bottom: 6px; }
+  .partyActions { display: flex; align-items: center; justify-content: space-between; }
+  .partyActions > * + * { margin-left: 10px; }
+  .memGrid { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; width: 100%; margin: 0 auto; }
+  .memTile { display: flex; align-items: center; justify-content: center; width: 47%; height: 24vh; margin: 1%; }
+  .memGrid.c3 .memTile, .memGrid.size6 .memTile { width: 31%; height: 24vh; margin: 1%; }
+  .memGrid.size9 .memTile { width: 31%; height: 19vh; margin: 0.8%; }
+  .memTile img { max-width: 100%; max-height: 100%; width: auto; height: auto; }
+  .memCompare { display: flex; flex-wrap: wrap; justify-content: center; width: 100%; }
+  .memCompare figure { width: 46%; margin: 0 2%; }
+  .memCompare figure .memTile { width: 100%; height: 24vh; margin: 0; }
+  .memCompare .note { width: 100%; }
+
+  /* Flex gap fallbacks (Chromium < 84 has no flex gap) */
+  .page > * + * { margin-top: 12px; }
+  .stage > * + * { margin-top: 12px; }
+  .stack > * + * { margin-top: 10px; }
+  .result > * + * { margin-top: 12px; }
+  .row > * + * { margin-left: 10px; }
+  .tabs > * + *, .choices > * + * { margin-left: 6px; }
+  .inputRow > * + * { margin-left: 8px; }
+  .tvTips > * + * { margin-left: 1.2vw; }
+  .homeNav > * + * { margin-left: 6px; }
+  .tags > * { margin: 4px; }
+  .progress > i + i { margin-left: 3px; }
+  .whoCard > * + * { margin-top: 10px; }
+  .timerBox > * + * { margin-top: 8px; }
+  .memCompare figure > * + * { margin-top: 6px; }
+  .title > * + * { margin-left: 8px; }
+  .foot > * + * { margin-left: 8px; }
+  #sheet > * + * { margin-top: 12px; }
+  #heading > * + * { margin-left: 8px; }
+  button > svg:first-child { margin-right: 6px; }
+  button.ico > svg:first-child, .homeNav button > svg:first-child { margin-right: 0; }
+  .homeNav button > * + * { margin-top: 4px; }
+  .btn.minor > svg:last-child { margin-right: 0; }
+  .docRow > svg { margin-left: 8px; margin-right: 0; }
+  .film > * + * { margin-left: 6px; }
+
+  @media (min-width: 800px) and (min-aspect-ratio: 6/5) {
+    .page.home {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: flex-start;
+      height: 100vh;
+      max-height: 100vh;
+      overflow: hidden;
+      padding: 4.5vh 2.2vw;
+    }
+    .page.home > * + * { margin-top: 0; }
+    .page.home .homeHead {
+      width: 37%;
+      margin: auto 0;
+    }
+    .page.home .homeHead > * + * { margin-top: 2vh; }
+    .page.home .brandLogo { max-height: 27vh; }
+    .page.home .homeNav {
+      width: 37%;
+      margin-top: 0;
+      margin-bottom: 0.5vh;
+    }
+    .page.home .cards {
+      position: absolute;
+      top: 4.5vh;
+      bottom: 4.5vh;
+      right: 2.2vw;
+      width: 57%;
+      height: auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-content: space-between;
+    }
+    .page.home .gameCard {
+      width: 48.2%;
+      height: 47.2%;
+      margin: 0;
+      padding: 1.8vh 1vw 2vh;
+    }
+    .page.home .gameCard img { max-height: 60%; }
+
+    .movie .stage {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .movie .stage > * + * { margin-top: 0; }
+    .movie .stage > h1 { width: 100%; margin-bottom: 1.5vh; }
+    .movie .stage .movieArt { width: 54%; }
+    .movie .stage #mControls { width: 42%; display: flex; flex-direction: column; }
+    .movie .stage #mControls > * + * { margin-top: 1.8vh; }
+    .movie .stage.revealed .movieArt { width: 46%; }
+    .movie .stage.revealed #mControls { width: 50%; }
+    .movie #mControls .picklist button { width: 48.5%; margin-bottom: 0.8vh; }
+    .movie #mControls .picklist.many button { width: 32%; }
+
+    .memory .stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .memory .stage > * + * { margin-top: 1.6vh; }
+    .memory .stage .memGrid.size4 { max-width: 62vh; }
+    .memory .stage .memGrid.size6 { max-width: 96vh; }
+    .memory .stage .memGrid.size9 { max-width: 72vh; }
+    .memory .stage .memGrid.size4 .memTile { width: 46%; height: 27vh; margin: 1%; }
+    .memory .stage .memGrid.size6 .memTile { width: 31%; height: 27vh; margin: 1%; }
+    .memory .stage .memGrid.size9 .memTile { width: 31%; height: 19vh; margin: 0.8%; }
+    .memory .stage:not(.revealed) > .btn { width: auto; min-width: 28vw; padding: 1.2vh 3vw; }
+    .memory .stage .memCompare { max-width: 64vh; }
+    .memory .stage .memCompare figure .memTile { height: 24vh; }
+    .memory .stage.revealed .picklist { width: 100%; max-width: 70vw; max-height: 28vh; }
+
+    .who .stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .who .whoCard { width: 100%; max-width: 72vw; }
+    .who.voting .whoCard { padding: 2vw; min-height: 14vh; }
+    .who .picklist { width: 100%; max-width: 72vw; max-height: 28vh; }
+    .who .row { width: 100%; max-width: 72vw; }
+
+    .timed {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-content: flex-start;
+      align-items: center;
+    }
+    .timed > * + * { margin-top: 0; }
+    .timed header { width: 100%; margin-bottom: 2vh; }
+    .timed .timerBox { width: 28%; }
+    .timed .stage { width: 69%; margin-left: 3%; }
+  }
+}
+
 </style>
 </head>
 <body>
