@@ -1,5 +1,5 @@
 "use strict";
-var CACHE_NAME = "vecherok-tv-103-core";
+var CACHE_NAME = "vecherok-tv-104-core";
 var ART_CACHE = "vecherok-tv-103-art";
 var ART_TOTAL = 120;
 var CORE_FILES = [
@@ -53,6 +53,27 @@ self.addEventListener("fetch", function (e) {
   var url;
   try { url = new URL(e.request.url); } catch (_err) { return; }
   if (url.origin !== self.location.origin) return;
+
+  var isHtml = e.request.mode === "navigate" || url.pathname.slice(-1) === "/" || url.pathname.slice(-5) === ".html";
+  if (isHtml) {
+    e.respondWith(
+      fetch(e.request).then(function (resp) {
+        if (resp && resp.ok && resp.type === "basic") {
+          var clone = resp.clone();
+          caches.open(CACHE_NAME).then(function (c) {
+            return c.put(e.request, clone);
+          }).catch(function () {});
+        }
+        return resp;
+      }).catch(function () {
+        return caches.match(e.request).then(function (cached) {
+          return cached || caches.match("./index.html") || Response.error();
+        });
+      })
+    );
+    return;
+  }
+
   var isArt = url.pathname.indexOf("/art/films/") !== -1;
   var bucket = isArt ? ART_CACHE : CACHE_NAME;
 
