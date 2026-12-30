@@ -2114,6 +2114,7 @@ html.no-grid .homeHead {
   display: flex;
   flex-direction: column;
   width: 100%;
+  align-self: stretch;
 }
 html.no-grid .homeHead > * + * { margin-top: 12px; }
 html.no-grid .cards {
@@ -2233,23 +2234,27 @@ html.no-grid .memCompare .note { width: 100%; }
   }
   html.no-grid .page.home > * + * { margin-top: 0; }
   html.no-grid .page.home .homeHead {
-    width: 37%;
+    width: 36%;
     margin: auto 0;
+    align-self: flex-start;
   }
   html.no-grid .page.home .homeHead > * + * { margin-top: 2vh; }
-  html.no-grid .page.home .brandLogo { max-height: 27vh; }
+  html.no-grid .page.home .brandLogo { width: 100%; max-width: 22vw; max-height: 26vh; }
+  html.no-grid .page.home .tvTips { flex-wrap: wrap; }
   html.no-grid .page.home .homeNav {
-    width: 37%;
+    width: 36%;
     margin-top: 0;
     margin-bottom: 0.5vh;
+    align-self: flex-start;
   }
   html.no-grid .page.home .cards {
     position: absolute;
     top: 4.5vh;
     bottom: 4.5vh;
     right: 2.2vw;
-    width: 57%;
+    width: 58%;
     height: auto;
+    align-self: auto;
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
@@ -2274,23 +2279,27 @@ html.no-grid .memCompare .note { width: 100%; }
     flex-direction: row;
     flex-wrap: wrap;
     align-items: center;
+    align-content: center;
     justify-content: space-between;
   }
   html.no-grid .movie .stage > * + * { margin-top: 0; }
-  html.no-grid .movie .stage > h1 { width: 100%; margin-bottom: 1.5vh; }
-  html.no-grid .movie .stage .movieArt { width: 54%; }
-  html.no-grid .movie .stage #mControls { width: 42%; display: flex; flex-direction: column; }
+  html.no-grid .movie .stage > h1 { width: 100%; margin-bottom: 1.5vh; align-self: auto; }
+  html.no-grid .movie .stage .movieArt { width: 54%; align-self: center; }
+  html.no-grid .movie .stage #mControls { width: 42%; display: flex; flex-direction: column; align-self: center; }
   html.no-grid .movie .stage.revealed .movieArt { width: 46%; }
   html.no-grid .movie .stage.revealed #mControls { width: 50%; max-height: 70vh; overflow: auto; }
   html.no-grid .movie #mControls .picklist button { width: 48.5%; margin-bottom: 0.8vh; }
   html.no-grid .movie #mControls .picklist.many button { width: 32%; }
 
-  html.no-grid .memory .stage {
+  html.no-grid .memory .stage,
+  html.no-grid .memory .stage:not(.revealed),
+  html.no-grid .memory .stage.revealed {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
   }
+  html.no-grid .memory .stage > * { align-self: center; }
   html.no-grid .memory .stage > * + * { margin-top: 1.5vh; }
   html.no-grid .memory .stage .memGrid.size4 { max-width: 62vh; }
   html.no-grid .memory .stage .memGrid.size6 { max-width: 96vh; }
@@ -2298,17 +2307,19 @@ html.no-grid .memCompare .note { width: 100%; }
   html.no-grid .memory .stage .memGrid.size4 .memTile { width: 46%; height: 26vh; margin: 1vh 1%; }
   html.no-grid .memory .stage .memGrid.size6 .memTile { width: 31%; height: 26vh; margin: 1vh 1%; }
   html.no-grid .memory .stage .memGrid.size9 .memTile { width: 31%; height: 18vh; margin: 0.7vh 0.8%; }
-  html.no-grid .memory .stage:not(.revealed) > .btn { width: auto; min-width: 28vw; padding: 1.2vh 3vw; }
+  html.no-grid .memory .stage:not(.revealed) > .btn { width: auto; min-width: 28vw; padding: 1.2vh 3vw; align-self: center; }
   html.no-grid .memory .stage .memCompare { max-width: 64vh; }
   html.no-grid .memory .stage .memCompare figure .memTile { height: 22vh; }
   html.no-grid .memory .stage.revealed .picklist { width: 100%; max-width: 70vw; max-height: 26vh; }
 
-  html.no-grid .who .stage {
+  html.no-grid .who .stage,
+  html.no-grid .who.voting .stage {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
   }
+  html.no-grid .who .stage > * { align-self: center; }
   html.no-grid .who .stage > * + * { margin-top: 1.6vh; }
   html.no-grid .who .whoCard { width: 100%; max-width: 72vw; }
   html.no-grid .who.voting .whoCard { padding: 2vw; min-height: 14vh; }
@@ -2324,8 +2335,8 @@ html.no-grid .memCompare .note { width: 100%; }
   }
   html.no-grid .timed > * + * { margin-top: 0; }
   html.no-grid .timed header { width: 100%; margin-bottom: 2vh; }
-  html.no-grid .timed .timerBox { width: 28%; }
-  html.no-grid .timed .stage { width: 69%; margin-left: 3%; flex: none; }
+  html.no-grid .timed .timerBox { width: 28%; align-self: center; }
+  html.no-grid .timed .stage { width: 69%; margin-left: 3%; flex: none; min-height: 72vh; }
 }
 </style>
 </head>
