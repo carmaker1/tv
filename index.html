@@ -129,7 +129,7 @@ main {
   flex-direction: column;
   gap: 14px;
   text-align: center;
-  padding: 8px clamp(14px, 4.4vw, 24px) 22px;
+  padding: 8px 18px 22px; padding: 8px clamp(14px, 4.4vw, 24px) 22px;
   animation: enter 0.26s var(--ease);
 }
 @keyframes enter {
@@ -268,7 +268,7 @@ header {
   grid-template-columns: 44px 1fr 44px;
   align-items: center;
   min-height: 46px;
-  font-size: clamp(16px, 4.5vw, 20px);
+  font-size: 18px; font-size: clamp(16px, 4.5vw, 20px);
   letter-spacing: -0.5px;
   font-weight: 800;
 }
@@ -293,10 +293,10 @@ header b {
   line-height: 1.15;
 }
 h1 {
-  font-size: clamp(25px, 7.2vw, 36px);
+  font-size: 30px; font-size: clamp(25px, 7.2vw, 36px);
 }
 h2 {
-  font-size: clamp(21px, 5.8vw, 28px);
+  font-size: 24px; font-size: clamp(21px, 5.8vw, 28px);
 }
 h3 {
   font-size: 17px;
@@ -305,10 +305,10 @@ p,
 .small,
 small {
   line-height: 1.48;
-  overflow-wrap: anywhere;
+  word-wrap: break-word; overflow-wrap: break-word; overflow-wrap: anywhere;
 }
 .sub {
-  font-size: clamp(14px, 4vw, 17px);
+  font-size: 16px; font-size: clamp(14px, 4vw, 17px);
   font-weight: 700;
   color: var(--weak);
   margin-top: 4px;
@@ -330,7 +330,7 @@ small {
   min-height: 52px;
   gap: 10px;
   padding: 11px 14px;
-  font-size: clamp(16px, 4.6vw, 20px);
+  font-size: 18px; font-size: clamp(16px, 4.6vw, 20px);
 }
 .btn.red,
 .btn.gold,
@@ -340,7 +340,7 @@ small {
     0 4px 0 var(--ink),
     0 7px 10px rgba(48, 28, 9, 0.08);
   margin-bottom: 4px;
-  min-height: clamp(54px, 7.4vh, 66px);
+  min-height: 58px; min-height: clamp(54px, 7.4vh, 66px);
 }
 .red {
   color: #fffaf0;
@@ -405,6 +405,7 @@ small {
 
 /* ==================== HOME MENU (Vecherok 2x2 Grid) ==================== */
 .home {
+  height: 100vh;
   height: 100dvh;
   height: calc(
     100dvh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)
@@ -413,12 +414,12 @@ small {
   max-height: 1020px;
   display: grid;
   grid-template-rows: auto minmax(0, 1fr) auto;
-  gap: clamp(10px, 1.8vh, 18px);
-  padding: clamp(8px, 1.8vh, 18px) clamp(14px, 4.2vw, 24px) 10px;
+  grid-gap: 14px; gap: 14px; gap: clamp(10px, 1.8vh, 18px);
+  padding: 14px 18px 10px; padding: clamp(8px, 1.8vh, 18px) clamp(14px, 4.2vw, 24px) 10px;
 }
 .homeHead {
   display: grid;
-  gap: clamp(10px, 1.6vh, 16px);
+  grid-gap: 12px; gap: 12px; gap: clamp(10px, 1.6vh, 16px);
 }
 .brandRow {
   display: grid;
@@ -430,20 +431,20 @@ small {
 }
 .brandLogo {
   display: block;
-  width: min(52vw, 21vh, 250px);
+  width: 210px; width: min(52vw, 21vh, 250px);
   height: auto;
   margin: 0 auto 2px;
 }
 .brandSub {
-  font-size: clamp(12.5px, 3.5vw, 15px);
+  font-size: 14px; font-size: clamp(12.5px, 3.5vw, 15px);
   font-weight: 700;
   color: var(--weak);
   letter-spacing: -0.2px;
 }
 .quickBtn {
   border-radius: 999px;
-  font-size: clamp(18px, 5.2vw, 24px);
-  min-height: clamp(50px, 7vh, 62px);
+  font-size: 21px; font-size: clamp(18px, 5.2vw, 24px);
+  min-height: 54px; min-height: clamp(50px, 7vh, 62px);
 }
 .resumeBar {
   display: flex;
@@ -465,7 +466,7 @@ small {
 }
 .cards {
   display: grid;
-  gap: clamp(10px, 1.7vh, 16px) clamp(10px, 2.8vw, 16px);
+  grid-gap: 14px; gap: 14px; gap: clamp(10px, 1.7vh, 16px) clamp(10px, 2.8vw, 16px);
   grid-template: repeat(2, minmax(0, 1fr)) / repeat(2, minmax(0, 1fr));
 }
 .gameCard {
@@ -474,14 +475,14 @@ small {
   box-shadow:
     0 4px 0 var(--ink),
     inset 0 0 24px rgba(255, 255, 255, 0.22);
-  border-radius: clamp(18px, 4.8vw, 24px);
+  border-radius: 20px; border-radius: clamp(18px, 4.8vw, 24px);
   display: grid;
   justify-items: center;
   align-content: center;
   grid-template-rows: minmax(0, 1fr) auto auto;
   gap: 4px;
   width: 100%;
-  padding: clamp(8px, 1.4vh, 14px) 6px;
+  padding: 10px 6px; padding: clamp(8px, 1.4vh, 14px) 6px;
   overflow: hidden;
   text-align: center;
 }
@@ -498,13 +499,13 @@ small {
   min-height: 0;
 }
 .gameCard b {
-  font-size: clamp(16px, 4.6vw, 24px);
+  font-size: 20px; font-size: clamp(16px, 4.6vw, 24px);
   letter-spacing: -0.04em;
   line-height: 1.05;
   font-weight: 800;
 }
 .gameCard small {
-  font-size: clamp(11.5px, 3.1vw, 14px);
+  font-size: 13px; font-size: clamp(11.5px, 3.1vw, 14px);
   color: #273350;
   font-weight: 600;
 }
@@ -519,7 +520,7 @@ small {
   flex: 1;
   flex-direction: column;
   min-height: 52px;
-  font-size: clamp(11.5px, 3.2vw, 14px);
+  font-size: 13px; font-size: clamp(11.5px, 3.2vw, 14px);
   gap: 3px;
   color: var(--ink);
 }
@@ -600,7 +601,7 @@ input::placeholder {
   gap: 6px;
   font-size: 14.5px;
   min-height: 38px;
-  overflow-wrap: anywhere;
+  word-wrap: break-word; overflow-wrap: break-word; overflow-wrap: anywhere;
   max-width: 100%;
 }
 .tag:nth-child(3n + 2) {
@@ -674,9 +675,12 @@ input::placeholder {
   top: 8px;
   background: linear-gradient(
       90deg,
-      transparent 0 21%,
-      #fffae9 21% 79%,
-      transparent 79%
+      transparent 0%,
+      transparent 21%,
+      #fffae9 21%,
+      #fffae9 79%,
+      transparent 79%,
+      transparent 100%
     )
     0 0 / 6.25% 100%;
 }
@@ -688,14 +692,14 @@ input::placeholder {
   object-fit: contain;
   display: block;
   width: 42%;
-  height: clamp(118px, 34vw, 186px);
+  height: 150px; height: clamp(118px, 34vw, 186px);
   transition:
     width 0.25s var(--ease),
     height 0.25s var(--ease);
 }
 .film.three img {
   width: 28%;
-  height: clamp(96px, 26vw, 140px);
+  height: 120px; height: clamp(96px, 26vw, 140px);
 }
 .film strong {
   font:
@@ -716,7 +720,7 @@ input::placeholder {
 .stage {
   display: flex;
   flex-direction: column;
-  gap: clamp(14px, 2.4vh, 24px);
+  gap: 18px; gap: clamp(14px, 2.4vh, 24px);
   justify-content: center;
   flex: 1;
   padding: 6px 0;
@@ -762,7 +766,7 @@ input::placeholder {
   gap: 8px;
 }
 .title h1 {
-  font-size: clamp(23px, 6.8vw, 34px);
+  font-size: 28px; font-size: clamp(23px, 6.8vw, 34px);
 }
 .reason {
   font-size: 15px;
@@ -784,6 +788,7 @@ input::placeholder {
 .picklist {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-gap: 8px;
   gap: 8px;
 }
 .picklist button {
@@ -794,7 +799,7 @@ input::placeholder {
   font-size: 15px;
   min-height: 48px;
   justify-content: space-between;
-  overflow-wrap: anywhere;
+  word-wrap: break-word; overflow-wrap: break-word; overflow-wrap: anywhere;
 }
 .picklist b {
   padding: 2px 7px;
@@ -809,7 +814,7 @@ input::placeholder {
   border: 2px solid var(--ink);
   box-shadow: 0 5px 0 var(--ink);
   border-radius: 22px;
-  padding: clamp(24px, 5vh, 42px) 18px;
+  padding: 32px 18px; padding: clamp(24px, 5vh, 42px) 18px;
   min-height: 190px;
   display: flex;
   flex-direction: column;
@@ -827,7 +832,7 @@ input::placeholder {
   color: var(--ink);
 }
 .whoText {
-  font-size: clamp(20px, 5.6vw, 27px);
+  font-size: 23px; font-size: clamp(20px, 5.6vw, 27px);
   font-weight: 800;
   line-height: 1.25;
   text-wrap: balance;
@@ -857,7 +862,7 @@ input::placeholder {
   gap: 8px;
 }
 .timerNum {
-  font-size: clamp(40px, 12vw, 56px);
+  font-size: 48px; font-size: clamp(40px, 12vw, 56px);
   font-weight: 900;
   line-height: 1;
   font-variant-numeric: tabular-nums;
@@ -871,16 +876,16 @@ input::placeholder {
   border: 2px solid var(--ink);
   box-shadow: 0 5px 0 var(--ink);
   border-radius: 22px;
-  padding: clamp(32px, 6vh, 52px) 16px;
+  padding: 40px 16px; padding: clamp(32px, 6vh, 52px) 16px;
   min-height: 170px;
   display: grid;
-  place-items: center;
+  align-items: center; justify-items: center; place-items: center;
 }
 .wordBig {
-  font-size: clamp(28px, 8.2vw, 40px);
+  font-size: 34px; font-size: clamp(28px, 8.2vw, 40px);
   font-weight: 900;
   letter-spacing: -0.03em;
-  overflow-wrap: anywhere;
+  word-wrap: break-word; overflow-wrap: break-word; overflow-wrap: anywhere;
 }
 .turnWord {
   display: flex;
@@ -905,6 +910,7 @@ input::placeholder {
 /* ==================== WHAT CHANGED (MEMORY) ==================== */
 .memGrid {
   display: grid;
+  grid-gap: 8px;
   gap: 8px;
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
@@ -917,7 +923,7 @@ input::placeholder {
   padding: 6px;
   aspect-ratio: 1.08;
   display: grid;
-  place-items: center;
+  align-items: center; justify-items: center; place-items: center;
   border: 2px solid #022630;
   overflow: hidden;
   width: 100%;
@@ -937,6 +943,7 @@ button.memTile:active {
 .memCompare {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  grid-gap: 10px;
   gap: 10px;
 }
 .memCompare figure {
@@ -960,7 +967,7 @@ button.memTile:active {
   gap: 12px;
   padding: 11px 4px;
   border-bottom: 1px solid var(--line);
-  overflow-wrap: anywhere;
+  word-wrap: break-word; overflow-wrap: break-word; overflow-wrap: anywhere;
 }
 .rank.top {
   background: #ffebb0;
@@ -984,6 +991,7 @@ button.memTile:active {
 .metrics {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  grid-gap: 10px;
   gap: 10px;
 }
 .metrics p {
@@ -1016,7 +1024,6 @@ dialog {
   border: 0;
   padding: 0;
   width: 100%; max-width: 540px; width: min(540px, 100%);
-  max-width: 100%;
   max-height: 92dvh;
   margin: auto auto 0;
   border-radius: 26px 26px 0 0;
@@ -1031,7 +1038,7 @@ dialog::backdrop {
 }
 #sheet {
   background: var(--paper);
-  padding: 12px 18px max(24px, env(safe-area-inset-bottom, 0px));
+  padding: 12px 18px 24px; padding: 12px 18px max(24px, env(safe-area-inset-bottom, 0px));
   display: flex;
   flex-direction: column;
   gap: 14px;
@@ -1065,7 +1072,7 @@ dialog::backdrop {
 }
 .item span {
   flex: 1;
-  overflow-wrap: anywhere;
+  word-wrap: break-word; overflow-wrap: break-word; overflow-wrap: anywhere;
 }
 .dot {
   width: 20px;
@@ -1073,7 +1080,7 @@ dialog::backdrop {
   border-radius: 50%;
   border: 2px solid #777;
   display: grid;
-  place-items: center;
+  align-items: center; justify-items: center; place-items: center;
   flex: none;
 }
 .dot.active {
@@ -1150,11 +1157,11 @@ dialog::backdrop {
   }
   .home {
     grid-template: 1fr auto / minmax(240px, 0.85fr) minmax(0, 1.35fr);
-    column-gap: clamp(16px, 3.2vw, 34px);
+    grid-column-gap: 24px; column-gap: 24px; column-gap: clamp(16px, 3.2vw, 34px);
     min-height: 320px;
     max-height: 760px;
     align-items: center;
-    padding: clamp(10px, 2.6vh, 24px) clamp(16px, 3vw, 28px);
+    padding: 16px 22px; padding: clamp(10px, 2.6vh, 24px) clamp(16px, 3vw, 28px);
   }
   .homeHead {
     align-self: center;
@@ -1165,19 +1172,19 @@ dialog::backdrop {
     align-self: stretch;
   }
   .brandLogo {
-    width: min(22vw, 42vh, 240px);
+    width: 220px; width: min(22vw, 42vh, 240px);
   }
   .gameCard b {
-    font-size: clamp(16px, min(2.4vw, 5vh), 26px);
+    font-size: 22px; font-size: clamp(16px, min(2.4vw, 5vh), 26px);
   }
   .gameCard small {
-    font-size: clamp(11px, 1.6vw, 15px);
+    font-size: 13px; font-size: clamp(11px, 1.6vw, 15px);
   }
   .film img {
-    height: clamp(92px, 30vh, 170px);
+    height: 140px; height: clamp(92px, 30vh, 170px);
   }
   .film.three img {
-    height: clamp(82px, 24vh, 130px);
+    height: 110px; height: clamp(82px, 24vh, 130px);
   }
   .memGrid {
     max-width: 460px;
@@ -1213,9 +1220,14 @@ dialog::backdrop {
 
 /* 1.0.1. Use the visible viewport, including the safe areas in installed PWAs. */
 :root {
-  --usable: calc(
-    100vh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)
-  );
+  --usable: 100vh;
+}
+@supports (padding: env(safe-area-inset-top)) {
+  :root {
+    --usable: calc(
+      100vh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)
+    );
+  }
 }
 @supports (height: 100dvh) {
   :root {
@@ -1233,6 +1245,7 @@ dialog::backdrop {
 }
 #teamNameForm {
   display: grid;
+  grid-gap: 14px;
   gap: 14px;
 }
 .resumeBar strong {
@@ -1257,7 +1270,7 @@ header b,
 button,
 .wordBig,
 .whoText {
-  overflow-wrap: anywhere;
+  word-wrap: break-word; overflow-wrap: break-word; overflow-wrap: anywhere;
 }
 header b {
   min-width: 0;
@@ -1280,13 +1293,13 @@ header b {
   margin-left: auto; margin-right: auto;
 }
 .memGrid.size4 {
-  max-width: min(100%, calc(var(--usable) - 245px), 610px);
+  max-width: 560px; max-width: min(100%, calc(var(--usable) - 245px), 610px);
 }
 .memGrid.size6 {
-  max-width: min(100%, calc((var(--usable) - 245px) * 0.68), 480px);
+  max-width: 440px; max-width: min(100%, calc((var(--usable) - 245px) * 0.68), 480px);
 }
 .memGrid.size9 {
-  max-width: min(100%, calc(var(--usable) - 245px), 660px);
+  max-width: 600px; max-width: min(100%, calc(var(--usable) - 245px), 660px);
 }
 .memTile {
   min-width: 0;
@@ -1298,7 +1311,7 @@ header b {
   min-width: 0;
 }
 .memCompare {
-  width: min(100%, 510px);
+  width: 100%; max-width: 510px; width: min(100%, 510px);
   margin-left: auto; margin-right: auto;
 }
 .memCompare figure {
@@ -1320,7 +1333,7 @@ header b {
     height: 30px;
   }
   .movie .film img {
-    height: clamp(162px, 23vw, 245px);
+    height: 200px; height: clamp(162px, 23vw, 245px);
   }
   .memory .stage:not(.revealed) {
     gap: 16px;
@@ -1332,8 +1345,9 @@ header b {
   }
   .home {
     grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.3fr);
+    grid-column-gap: 3vw;
     column-gap: 3vw;
-    padding: clamp(8px, 2.4vh, 24px) min(2.6vw, 24px);
+    padding: 16px 20px; padding: clamp(8px, 2.4vh, 24px) min(2.6vw, 24px);
     max-height: 800px;
     margin-top: max(0px, calc((var(--usable) - 800px) / 2)); margin-bottom: max(0px, calc((var(--usable) - 800px) / 2));
   }
@@ -1348,50 +1362,50 @@ header b {
     grid-template-columns: minmax(0, 1fr);
   }
   .homeNav button {
-    font-size: clamp(10px, 1.62vw, 15px);
+    font-size: 13px; font-size: clamp(10px, 1.62vw, 15px);
     letter-spacing: -0.35px;
   }
   .homeNav {
     gap: 5px;
   }
   .brandLogo {
-    width: min(21vw, 41vh, 235px);
+    width: 210px; width: min(21vw, 41vh, 235px);
     max-width: 100%;
   }
   .brandRow {
     grid-template-columns: 44px minmax(0, 1fr) 44px;
   }
   .brandSub {
-    font-size: clamp(11px, 1.86vw, 17px);
+    font-size: 14px; font-size: clamp(11px, 1.86vw, 17px);
   }
   .quickBtn {
-    font-size: clamp(17px, 2.95vw, 26px);
+    font-size: 22px; font-size: clamp(17px, 2.95vw, 26px);
     padding: 9px;
     gap: 7px;
   }
   .resumeBar {
-    font-size: clamp(11px, 1.83vw, 15px);
+    font-size: 13px; font-size: clamp(11px, 1.83vw, 15px);
     padding-left: 7px; padding-right: 7px;
     gap: 4px;
   }
   .resumeBar span {
-    font-size: clamp(10px, 1.6vw, 14px);
+    font-size: 12px; font-size: clamp(10px, 1.6vw, 14px);
   }
   .gameCard {
     padding: 6px 3px;
     gap: 3px;
   }
   .gameCard b {
-    font-size: clamp(16px, min(2.75vw, 5.25vh), 30px);
+    font-size: 24px; font-size: clamp(16px, min(2.75vw, 5.25vh), 30px);
   }
   .cards {
-    column-gap: clamp(9px, 1.7vw, 18px);
+    grid-column-gap: 14px; column-gap: 14px; column-gap: clamp(9px, 1.7vw, 18px);
   }
   main.m-game {
     width: 100%; max-width: 1180px; width: min(100%, 1180px);
   }
   .movie.page, .memory.page, .who.page, .timed.page {
-    padding: 4px clamp(12px, 3vw, 30px) 10px;
+    padding: 4px 20px 10px; padding: 4px clamp(12px, 3vw, 30px) 10px;
     gap: 6px;
   }
   .movie header, .memory header, .who header, .timed header {
@@ -1410,11 +1424,12 @@ header b {
     grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
     grid-template-rows: auto auto;
     align-content: center;
+    grid-column-gap: 3vw;
     column-gap: 3vw;
   }
   .movie .stage > h1 {
     grid-column: 1;
-    font-size: clamp(21px, 5vh, 32px);
+    font-size: 26px; font-size: clamp(21px, 5vh, 32px);
     align-self: end;
   }
   .movie .film {
@@ -1426,7 +1441,7 @@ header b {
   }
   .movie .film img,
   .movie .film.three img {
-    height: min(22vw, calc(var(--usable) - 214px), 245px);
+    height: 22vh; height: min(22vw, calc(var(--usable) - 214px), 245px);
   }
   .movie .film.three img {
     width: 27%;
@@ -1450,7 +1465,7 @@ header b {
   }
   .movie .hint,
   .movie .note {
-    font-size: clamp(14px, 2vw, 17px);
+    font-size: 16px; font-size: clamp(14px, 2vw, 17px);
     padding: 8px 10px;
   }
   .movie .stage.revealed {
@@ -1461,14 +1476,14 @@ header b {
     align-self: center;
   }
   .movie .title h1 {
-    font-size: clamp(19px, 2.75vw, 29px);
+    font-size: 24px; font-size: clamp(19px, 2.75vw, 29px);
   }
   .movie .reason {
-    font-size: clamp(13px, 1.83vw, 16px);
+    font-size: 15px; font-size: clamp(13px, 1.83vw, 16px);
     line-height: 1.32;
   }
   .movie .revealed #mControls {
-    max-height: max(178px, calc(var(--usable) - 132px));
+    max-height: 70vh; max-height: max(178px, calc(var(--usable) - 132px));
     overflow: auto;
     padding: 2px 6px 6px;
     scrollbar-width: thin;
@@ -1478,12 +1493,13 @@ header b {
   .memory .btn {
     padding: 8px 11px;
     min-height: 46px;
-    font-size: clamp(15px, 2.1vw, 19px);
+    font-size: 17px; font-size: clamp(15px, 2.1vw, 19px);
   }
   .memory .stage:not(.revealed),
   .memory .stage.revealed {
     display: grid;
     grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+    grid-column-gap: 3vw;
     column-gap: 3vw;
     align-content: center;
   }
@@ -1492,7 +1508,7 @@ header b {
   }
   .memory .stage h2 {
     align-self: end;
-    font-size: clamp(20px, 3.8vw, 32px);
+    font-size: 26px; font-size: clamp(20px, 3.8vw, 32px);
     text-wrap: balance;
   }
   .memory .stage .memGrid,
@@ -1504,26 +1520,27 @@ header b {
   }
   .memGrid.size4,
   .memCompare {
-    max-width: min(100%, calc(var(--usable) - 92px), 610px);
+    max-width: 610px; max-width: min(100%, calc(var(--usable) - 92px), 610px);
   }
   .memGrid.size6 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    max-width: min(100%, calc((var(--usable) - 92px) * 1.48), 755px);
+    max-width: 755px; max-width: min(100%, calc((var(--usable) - 92px) * 1.48), 755px);
   }
   .memGrid.size9 {
-    max-width: min(100%, calc(var(--usable) - 92px), 620px);
+    max-width: 620px; max-width: min(100%, calc(var(--usable) - 92px), 620px);
   }
   .memory .stage .memCompare {
     grid-row: 1/6;
-    max-width: min(100%, calc((var(--usable) - 109px) * 2), 580px);
+    max-width: 580px; max-width: min(100%, calc((var(--usable) - 109px) * 2), 580px);
   }
   .memory .revealed .picklist,
   .who .picklist {
-    max-height: max(55px, calc(var(--usable) - 271px));
+    max-height: 38vh; max-height: max(55px, calc(var(--usable) - 271px));
     overflow: auto;
     padding: 2px 3px;
   }
   .memory .revealed.has-picklist {
+    grid-gap: 5px 3vw;
     gap: 5px 3vw;
   }
   .memory .revealed.has-picklist h2 {
@@ -1534,6 +1551,7 @@ header b {
     display: grid;
     grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
     align-content: center;
+    grid-column-gap: 3vw;
     column-gap: 3vw;
   }
   .who.voting .stage > * {
@@ -1545,26 +1563,27 @@ header b {
     align-self: center;
   }
   .who .whoCard {
-    min-height: clamp(134px, 39vh, 310px);
+    min-height: 36vh; min-height: clamp(134px, 39vh, 310px);
     padding: 12px;
   }
   .whoText {
-    font-size: clamp(18px, 3vw, 30px);
+    font-size: 24px; font-size: clamp(18px, 3vw, 30px);
   }
   .who .picklist {
-    max-height: max(104px, calc(var(--usable) - 193px));
+    max-height: 45vh; max-height: max(104px, calc(var(--usable) - 193px));
   }
   .who .row {
     gap: 7px;
   }
   .who.voting .row button {
-    font-size: clamp(13px, 1.9vw, 18px);
+    font-size: 16px; font-size: clamp(13px, 1.9vw, 18px);
     padding: 7px;
   }
   .timed {
     display: grid;
     grid-template-columns: minmax(118px, 1fr) minmax(0, 2.65fr);
     grid-template-rows: auto 1fr;
+    grid-column-gap: 3vw;
     column-gap: 3vw;
   }
   .timed header {
@@ -1575,14 +1594,14 @@ header b {
     align-self: center;
   }
   .timed .timerNum {
-    font-size: clamp(50px, 17vh, 94px);
+    font-size: 72px; font-size: clamp(50px, 17vh, 94px);
   }
   .timed .wordCard {
-    min-height: clamp(92px, 32vh, 240px);
+    min-height: 28vh; min-height: clamp(92px, 32vh, 240px);
     padding: 10px;
   }
   .timed .wordBig {
-    font-size: clamp(22px, 4.35vw, 46px);
+    font-size: 36px; font-size: clamp(22px, 4.35vw, 46px);
   }
   .timed .row button {
     min-height: 48px;
@@ -1643,6 +1662,7 @@ header b {
 }
 .partyActions {
   display: grid;
+  grid-gap: 6px;
   gap: 6px;
 }
 @media (min-aspect-ratio: 6/5) and (min-width: 560px) {
@@ -1651,7 +1671,7 @@ header b {
     margin-top: 3px;
   }
   .memory .stage:not(.revealed) .small {
-    font-size: clamp(15px, 2.1vw, 19px);
+    font-size: 17px; font-size: clamp(15px, 2.1vw, 19px);
   }
   .movie .movieArt {
     grid-column: 1;
@@ -1661,7 +1681,7 @@ header b {
     align-self: center;
   }
   .movie .stage.revealed .film img {
-    height: clamp(62px, 22vh, 185px);
+    height: 22vh; height: clamp(62px, 22vh, 185px);
   }
   .movie .stage.revealed .film {
     min-height: 90px;
@@ -1706,13 +1726,13 @@ header b {
     min-height: 45px;
   }
   .movie .stage.revealed #mControls {
-    max-height: max(184px, calc(var(--usable) - 128px));
+    max-height: 70vh; max-height: max(184px, calc(var(--usable) - 128px));
   }
   .movie .foot {
     flex-wrap: nowrap;
   }
   .movie .stage.revealed .movieArt .reason {
-    max-height: max(
+    max-height: 24vh; max-height: max(
       60px,
       calc(var(--usable) - 178px - clamp(62px, 22vh, 185px))
     );
@@ -1764,13 +1784,13 @@ header b {
     padding: 2px 4px;
   }
   .movie #mControls .picklist.many span {
-    overflow-wrap: anywhere;
+    word-wrap: break-word; overflow-wrap: break-word; overflow-wrap: anywhere;
   }
   .movie #mControls.has-picklist {
     gap: 5px;
   }
   .movie #mControls.has-picklist .title h1 {
-    font-size: clamp(16px, 2.4vw, 27px);
+    font-size: 22px; font-size: clamp(16px, 2.4vw, 27px);
   }
 }
 @media (min-aspect-ratio: 6/5) and (min-width: 560px) and (min-height: 440px) {
@@ -1805,7 +1825,7 @@ header b {
   text-wrap: balance;
 }
 .collectionDone strong {
-  font-size: clamp(17px, 4.7vw, 22px);
+  font-size: 19px; font-size: clamp(17px, 4.7vw, 22px);
 }
 .collectionDone p {
   font-size: 14px;
@@ -1825,6 +1845,7 @@ dialog {
 .aboutBrand,
 .contactBox {
   display: grid;
+  grid-gap: 4px;
   gap: 4px;
   text-align: center;
   padding: 11px 8px;
@@ -1848,7 +1869,7 @@ dialog {
   color: #963328;
   text-decoration: underline;
   text-underline-offset: 3px;
-  overflow-wrap: anywhere;
+  word-wrap: break-word; overflow-wrap: break-word; overflow-wrap: anywhere;
   -webkit-touch-callout: default;
   user-select: text;
   -webkit-user-select: text;
@@ -1865,7 +1886,7 @@ dialog {
   text-align: left;
   gap: 8px;
   white-space: normal;
-  overflow-wrap: anywhere;
+  word-wrap: break-word; overflow-wrap: break-word; overflow-wrap: anywhere;
 }
 .docRow {
   border-top: 1px solid var(--line);
@@ -1891,12 +1912,12 @@ dialog {
 .docBody {
   text-align: left;
   line-height: 1.35;
-  overflow-wrap: anywhere;
+  word-wrap: break-word; overflow-wrap: break-word; overflow-wrap: anywhere;
   user-select: text;
   -webkit-user-select: text;
 }
 .docBody h2 {
-  font-size: clamp(18px, 5vw, 24px);
+  font-size: 21px; font-size: clamp(18px, 5vw, 24px);
   text-align: left;
   hyphens: auto;
 }
@@ -1930,11 +1951,11 @@ dialog:not([open]){display:none}
 #tvSeconds{display:inline-block;font-variant-numeric:tabular-nums;color:#ab2420}
 @media(min-width:800px) and (min-aspect-ratio:6/5){
   body{background:radial-gradient(ellipse at 30% 20%,#fffdf4,#fff4db)}
-  main#root{width:100%;margin:auto}
+  main#root{width:100%;max-width:none;margin:auto}
   .page{width: 74vw; min-width: 700px; max-width: 94vw; width: min(94vw, max(700px,66vw));margin:0 auto;padding:3.3vh 2vw;gap:1.55vh}
-  .page.home,.page.memory,.page.movie,.page.who,.page.timed{width:96vw;max-width:1980px;margin:0 auto;padding:4.7vh 2.2vw;gap:1.7vh}
-  .page.home{height:100vh;min-height:470px;max-height:none;grid-template:1fr auto/minmax(0, .87fr) minmax(0,1.34fr);column-gap:4.3vw}
-  .homeHead{gap:2.7vh}
+  .page.home,.page.memory,.page.movie,.page.who,.page.timed{width:96vw;min-width:0;max-width:1980px;margin:0 auto;padding:4.7vh 2.2vw;grid-gap:1.7vh;gap:1.7vh}
+  .page.home{height:100vh;min-height:470px;max-height:none;grid-template:1fr auto/minmax(0, .87fr) minmax(0,1.34fr);grid-column-gap:4.3vw;column-gap:4.3vw}
+  .homeHead{grid-gap:2.7vh;gap:2.7vh}
   .brandRow{grid-template-columns:4vw minmax(0,1fr) 4vw}
   .home .ico{width:4vw;height:4vw;min-height:34px;font-size:2vw}
   .home .brandLogo{width:24vw; width:min(27vw,46vh);max-height:31vh;object-fit:contain}
@@ -1942,8 +1963,8 @@ dialog:not([open]){display:none}
   .home .quickBtn{font-size:2.1vw;min-height:9vh}
   .home .resumeBar{padding:1.2vh 1vw;font-size:1.3vw;min-height:7vh}
   .home .resumeBar span{font-size:1.1vw}
-  .home .cards{gap:3.2vh 1.8vw}
-  .home .gameCard{border-radius:2.1vw;padding:1.8vh .7vw 2.3vh;gap:.7vh}
+  .home .cards{grid-gap:3.2vh 1.8vw;gap:3.2vh 1.8vw}
+  .home .gameCard{border-radius:2.1vw;padding:1.8vh .7vw 2.3vh;grid-gap:.7vh;gap:.7vh}
   .home .gameCard img{width:100%;height:100%;max-width:92%;object-fit:contain}
   .home .gameCard b{font-size:2.1vw}
   .home .gameCard small{font-size:1.25vw}
@@ -1975,10 +1996,10 @@ dialog:not([open]){display:none}
   .movie .stage .reason,.movie .stage .note{font-size:1.46vw}
   .movie .stage #mControls{gap:2.2vh}
   .movie #mControls .picklist button,.memory .picklist button{font-size:1.35vw;min-height:6.5vh}
-  .movie #mControls .picklist{gap:.65vw;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .movie #mControls .picklist{grid-gap:.65vw;gap:.65vw;grid-template-columns:repeat(2,minmax(0,1fr))}
   .movie #mControls .partyActions{gap:1vw}
   .movie #mControls .partyActions .btn,.movie #mControls .partyActions .link{font-size:1.32vw}
-  .memory .stage .memGrid{gap:1.6vh}
+  .memory .stage .memGrid{grid-gap:1.6vh;gap:1.6vh}
   .memory .stage .memGrid.size4,.memory .stage .memGrid.size9{max-width:76vh;max-width:min(100%,76vh)}
   .memory .stage .memGrid.size6{max-width:96vh;max-width:min(100%,109vh)}
   .memory .stage .memCompare{max-width:100%}
@@ -2020,181 +2041,296 @@ dialog:not([open]){display:none}
  .page.whoHub>h1{display:none}
 }
 
-.mailText{display:block;padding:6px 0;color:#963328;font-weight:700;overflow-wrap:anywhere;user-select:text;-webkit-user-select:text}
+.mailText{display:block;padding:6px 0;color:#963328;font-weight:700;word-wrap:break-word;overflow-wrap:break-word;overflow-wrap:anywhere;user-select:text;-webkit-user-select:text}
 .docBody .mailText{display:inline;padding:0}
-@supports not (row-gap: 1px){.stack>*+*{margin-top:12px}.row>*+*{margin-left:10px}.tabs>*+*{margin-left:6px}.choices>*+*{margin-left:6px}.tags>*{margin:4px}}
 
-/* Flexbox fallback for Smart TVs without CSS Grid (e.g. Samsung Tizen 4.0 / Chromium 56) */
-@supports not (display: grid) {
-  header { display: flex; align-items: center; justify-content: space-between; }
-  header b { flex: 1; text-align: center; padding: 0 8px; }
-  .brandRow { display: flex; align-items: center; justify-content: space-between; width: 100%; }
-  .brandCenter { flex: 1; min-width: 0; }
-  .home { display: flex; flex-direction: column; height: 100vh; min-height: 470px; }
-  .homeHead { display: flex; flex-direction: column; width: 100%; }
-  .homeHead > * + * { margin-top: 12px; }
-  .cards { display: flex; flex-wrap: wrap; justify-content: space-between; align-content: space-between; flex: 1; }
-  .gameCard {
-    display: flex; flex-direction: column; align-items: center; justify-content: center;
-    width: 48.5%; height: 47.5%; margin-bottom: 10px;
-  }
-  .gameCard img { flex: 1 1 auto; min-height: 0; max-height: 62%; width: auto; max-width: 88%; }
-  .gameCard b { margin-top: 4px; }
-  .gameCard small { margin-top: 2px; }
-  .wordCard, .dot { display: flex; align-items: center; justify-content: center; }
-  .aboutBrand, .contactBox, #teamNameForm { display: flex; flex-direction: column; }
-  .aboutBrand > * + *, .contactBox > * + * { margin-top: 4px; }
-  #teamNameForm > * + * { margin-top: 14px; }
-  .metrics { display: flex; flex-wrap: wrap; justify-content: space-between; }
-  .metrics p { width: 48.5%; margin-bottom: 8px; }
-  .picklist { display: flex; flex-wrap: wrap; justify-content: space-between; }
-  .picklist button { width: 48.5%; margin-bottom: 8px; }
-  .picklist.many button { width: 32%; margin-bottom: 6px; }
-  .partyActions { display: flex; align-items: center; justify-content: space-between; }
-  .partyActions > * + * { margin-left: 10px; }
-  .memGrid { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; width: 100%; margin: 0 auto; }
-  .memTile { display: flex; align-items: center; justify-content: center; width: 47%; height: 24vh; margin: 1%; }
-  .memGrid.c3 .memTile, .memGrid.size6 .memTile { width: 31%; height: 24vh; margin: 1%; }
-  .memGrid.size9 .memTile { width: 31%; height: 19vh; margin: 0.8%; }
-  .memTile img { max-width: 100%; max-height: 100%; width: auto; height: auto; }
-  .memCompare { display: flex; flex-wrap: wrap; justify-content: center; width: 100%; }
-  .memCompare figure { width: 46%; margin: 0 2%; }
-  .memCompare figure .memTile { width: 100%; height: 24vh; margin: 0; }
-  .memCompare .note { width: 100%; }
 
-  /* Flex gap fallbacks (Chromium < 84 has no flex gap) */
-  .page > * + * { margin-top: 12px; }
-  .stage > * + * { margin-top: 12px; }
-  .stack > * + * { margin-top: 10px; }
-  .result > * + * { margin-top: 12px; }
-  .row > * + * { margin-left: 10px; }
-  .tabs > * + *, .choices > * + * { margin-left: 6px; }
-  .inputRow > * + * { margin-left: 8px; }
-  .tvTips > * + * { margin-left: 1.2vw; }
-  .homeNav > * + * { margin-left: 6px; }
-  .tags > * { margin: 4px; }
-  .progress > i + i { margin-left: 3px; }
-  .whoCard > * + * { margin-top: 10px; }
-  .timerBox > * + * { margin-top: 8px; }
-  .memCompare figure > * + * { margin-top: 6px; }
-  .title > * + * { margin-left: 8px; }
-  .foot > * + * { margin-left: 8px; }
-  #sheet > * + * { margin-top: 12px; }
-  #heading > * + * { margin-left: 8px; }
-  button > svg:first-child { margin-right: 6px; }
-  button.ico > svg:first-child, .homeNav button > svg:first-child { margin-right: 0; }
-  .homeNav button > * + * { margin-top: 4px; }
-  .btn.minor > svg:last-child { margin-right: 0; }
-  .docRow > svg { margin-left: 8px; margin-right: 0; }
-  .film > * + * { margin-left: 6px; }
 
-  @media (min-width: 800px) and (min-aspect-ratio: 6/5) {
-    .page.home {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      align-items: flex-start;
-      height: 100vh;
-      max-height: 100vh;
-      overflow: hidden;
-      padding: 4.5vh 2.2vw;
-    }
-    .page.home > * + * { margin-top: 0; }
-    .page.home .homeHead {
-      width: 37%;
-      margin: auto 0;
-    }
-    .page.home .homeHead > * + * { margin-top: 2vh; }
-    .page.home .brandLogo { max-height: 27vh; }
-    .page.home .homeNav {
-      width: 37%;
-      margin-top: 0;
-      margin-bottom: 0.5vh;
-    }
-    .page.home .cards {
-      position: absolute;
-      top: 4.5vh;
-      bottom: 4.5vh;
-      right: 2.2vw;
-      width: 57%;
-      height: auto;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-content: space-between;
-    }
-    .page.home .gameCard {
-      width: 48.2%;
-      height: 47.2%;
-      margin: 0;
-      padding: 1.8vh 1vw 2vh;
-    }
-    .page.home .gameCard img { max-height: 60%; }
+/* ==================== FLEX GAP FALLBACK (Chromium 47-83 / Tizen 4-6 / webOS 4-6) ==================== */
+html.no-flex-gap .page:not(.home):not(.timed) > * + * { margin-top: 12px; }
+html.no-flex-gap .page:not(.movie):not(.memory):not(.voting) .stage > * + * { margin-top: 14px; }
+html.no-flex-gap .stack > * + * { margin-top: 12px; }
+html.no-flex-gap .result > * + * { margin-top: 14px; }
+html.no-flex-gap .row > * + * { margin-left: 10px; }
+html.no-flex-gap .tabs > * + *,
+html.no-flex-gap .choices > * + * { margin-left: 6px; }
+html.no-flex-gap .inputRow > * + * { margin-left: 8px; }
+html.no-flex-gap .tvTips > * + * { margin-left: 1.2vw; }
+html.no-flex-gap .homeNav > * + * { margin-left: 6px; }
+html.no-flex-gap .tags { margin: -4px; }
+html.no-flex-gap .tags > * { margin: 4px; }
+html.no-flex-gap .progress > i + i { margin-left: 3px; }
+html.no-flex-gap .whoCard > * + * { margin-top: 10px; }
+html.no-flex-gap .timerBox > * + * { margin-top: 8px; }
+html.no-flex-gap .memCompare figure > * + * { margin-top: 6px; }
+html.no-flex-gap .title > * + * { margin-left: 8px; }
+html.no-flex-gap .foot > * + * { margin-left: 8px; }
+html.no-flex-gap #sheet > * + * { margin-top: 14px; }
+html.no-flex-gap #heading > * + * { margin-left: 8px; }
+html.no-flex-gap .resumeBar > * + * { margin-left: 8px; }
+html.no-flex-gap .film > * + * { margin-left: 6px; }
+html.no-flex-gap button > svg:first-child { margin-right: 8px; }
+html.no-flex-gap button.ico > svg:first-child,
+html.no-flex-gap .homeNav button > svg:first-child { margin-right: 0; }
+html.no-flex-gap .homeNav button > * + * { margin-top: 4px; }
+html.no-flex-gap .btn.minor > svg:last-child { margin-right: 0; margin-left: auto; }
+html.no-flex-gap .docRow > svg { margin-left: 8px; margin-right: 0; }
 
-    .movie .stage {
-      display: flex;
-      flex-direction: row;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .movie .stage > * + * { margin-top: 0; }
-    .movie .stage > h1 { width: 100%; margin-bottom: 1.5vh; }
-    .movie .stage .movieArt { width: 54%; }
-    .movie .stage #mControls { width: 42%; display: flex; flex-direction: column; }
-    .movie .stage #mControls > * + * { margin-top: 1.8vh; }
-    .movie .stage.revealed .movieArt { width: 46%; }
-    .movie .stage.revealed #mControls { width: 50%; }
-    .movie #mControls .picklist button { width: 48.5%; margin-bottom: 0.8vh; }
-    .movie #mControls .picklist.many button { width: 32%; }
-
-    .memory .stage {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-    }
-    .memory .stage > * + * { margin-top: 1.6vh; }
-    .memory .stage .memGrid.size4 { max-width: 62vh; }
-    .memory .stage .memGrid.size6 { max-width: 96vh; }
-    .memory .stage .memGrid.size9 { max-width: 72vh; }
-    .memory .stage .memGrid.size4 .memTile { width: 46%; height: 27vh; margin: 1%; }
-    .memory .stage .memGrid.size6 .memTile { width: 31%; height: 27vh; margin: 1%; }
-    .memory .stage .memGrid.size9 .memTile { width: 31%; height: 19vh; margin: 0.8%; }
-    .memory .stage:not(.revealed) > .btn { width: auto; min-width: 28vw; padding: 1.2vh 3vw; }
-    .memory .stage .memCompare { max-width: 64vh; }
-    .memory .stage .memCompare figure .memTile { height: 24vh; }
-    .memory .stage.revealed .picklist { width: 100%; max-width: 70vw; max-height: 28vh; }
-
-    .who .stage {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-    }
-    .who .whoCard { width: 100%; max-width: 72vw; }
-    .who.voting .whoCard { padding: 2vw; min-height: 14vh; }
-    .who .picklist { width: 100%; max-width: 72vw; max-height: 28vh; }
-    .who .row { width: 100%; max-width: 72vw; }
-
-    .timed {
-      display: flex;
-      flex-direction: row;
-      flex-wrap: wrap;
-      align-content: flex-start;
-      align-items: center;
-    }
-    .timed > * + * { margin-top: 0; }
-    .timed header { width: 100%; margin-bottom: 2vh; }
-    .timed .timerBox { width: 28%; }
-    .timed .stage { width: 69%; margin-left: 3%; }
-  }
+@media (min-width: 800px) and (min-aspect-ratio: 6/5) {
+  html.no-flex-gap .page:not(.home):not(.timed) > * + * { margin-top: 1.55vh; }
+  html.no-flex-gap .page.movie > * + *,
+  html.no-flex-gap .page.memory > * + *,
+  html.no-flex-gap .page.who > * + * { margin-top: 1.7vh; }
+  html.no-flex-gap .page .stack > * + * { margin-top: 1.55vh; }
+  html.no-flex-gap .page .row > * + *,
+  html.no-flex-gap .page .tabs > * + *,
+  html.no-flex-gap .page .choices > * + * { margin-left: 1.15vw; }
+  html.no-flex-gap .movie .stage #mControls > * + * { margin-top: 2vh; }
+  html.no-flex-gap .movie #mControls .partyActions > * + * { margin-left: 1vw; }
+  html.no-flex-gap #sheet > * + * { margin-top: 2vh; }
 }
 
+/* ==================== NO-GRID FALLBACK (Chromium 47-56 / Samsung Tizen 3.0-4.0) ==================== */
+html.no-grid header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+html.no-grid header b { flex: 1; text-align: center; padding: 0 8px; }
+html.no-grid .brandRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+html.no-grid .brandCenter { flex: 1; min-width: 0; }
+html.no-grid .home {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  min-height: 470px;
+}
+html.no-grid .homeHead {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+html.no-grid .homeHead > * + * { margin-top: 12px; }
+html.no-grid .cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-content: space-between;
+  flex: 1;
+}
+html.no-grid .gameCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 48.5%;
+  height: 47.5%;
+  margin-bottom: 10px;
+}
+html.no-grid .gameCard img {
+  flex: 0 1 auto;
+  min-height: 0;
+  width: auto;
+  height: auto;
+  max-width: 88%;
+  max-height: 58%;
+}
+html.no-grid .gameCard b { margin-top: 4px; }
+html.no-grid .gameCard small { margin-top: 2px; }
+html.no-grid .wordCard,
+html.no-grid .dot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+html.no-grid .aboutBrand,
+html.no-grid .contactBox,
+html.no-grid #teamNameForm {
+  display: flex;
+  flex-direction: column;
+}
+html.no-grid .aboutBrand > * + *,
+html.no-grid .contactBox > * + * { margin-top: 4px; }
+html.no-grid #teamNameForm > * + * { margin-top: 14px; }
+html.no-grid .metrics {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+html.no-grid .metrics p { width: 48.5%; margin-bottom: 8px; }
+html.no-grid .picklist {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+html.no-grid .picklist button { width: 48.5%; margin-bottom: 8px; }
+html.no-grid .picklist.many button { width: 32%; margin-bottom: 6px; }
+html.no-grid .partyActions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+html.no-grid .partyActions > * + * { margin-left: 10px; }
+html.no-grid .memGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  width: 100%;
+  margin: 0 auto;
+}
+html.no-grid .memTile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 47%;
+  height: 24vh;
+  margin: 1%;
+}
+html.no-grid .memGrid.c3 .memTile,
+html.no-grid .memGrid.size6 .memTile {
+  width: 31%;
+  height: 24vh;
+  margin: 1%;
+}
+html.no-grid .memGrid.size9 .memTile {
+  width: 31%;
+  height: 18.5vh;
+  margin: 0.7vh 0.8%;
+}
+html.no-grid .memTile img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+}
+html.no-grid .memCompare {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+}
+html.no-grid .memCompare figure { width: 46%; margin: 0 2%; }
+html.no-grid .memCompare figure .memTile { width: 100%; height: 22vh; margin: 0; }
+html.no-grid .memCompare .note { width: 100%; }
+
+@media (min-width: 800px) and (min-aspect-ratio: 6/5) {
+  html.no-grid .page.home {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    height: 100vh;
+    max-height: 100vh;
+    overflow: hidden;
+    padding: 4.5vh 2.2vw;
+  }
+  html.no-grid .page.home > * + * { margin-top: 0; }
+  html.no-grid .page.home .homeHead {
+    width: 37%;
+    margin: auto 0;
+  }
+  html.no-grid .page.home .homeHead > * + * { margin-top: 2vh; }
+  html.no-grid .page.home .brandLogo { max-height: 27vh; }
+  html.no-grid .page.home .homeNav {
+    width: 37%;
+    margin-top: 0;
+    margin-bottom: 0.5vh;
+  }
+  html.no-grid .page.home .cards {
+    position: absolute;
+    top: 4.5vh;
+    bottom: 4.5vh;
+    right: 2.2vw;
+    width: 57%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-content: space-between;
+  }
+  html.no-grid .page.home .gameCard {
+    width: 48.2%;
+    height: 47.2%;
+    margin: 0;
+    padding: 1.8vh 1vw 2vh;
+  }
+  html.no-grid .page.home .gameCard img {
+    width: auto;
+    height: auto;
+    max-width: 88%;
+    max-height: 58%;
+    flex: 0 1 auto;
+  }
+
+  html.no-grid .movie .stage {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+  }
+  html.no-grid .movie .stage > * + * { margin-top: 0; }
+  html.no-grid .movie .stage > h1 { width: 100%; margin-bottom: 1.5vh; }
+  html.no-grid .movie .stage .movieArt { width: 54%; }
+  html.no-grid .movie .stage #mControls { width: 42%; display: flex; flex-direction: column; }
+  html.no-grid .movie .stage.revealed .movieArt { width: 46%; }
+  html.no-grid .movie .stage.revealed #mControls { width: 50%; max-height: 70vh; overflow: auto; }
+  html.no-grid .movie #mControls .picklist button { width: 48.5%; margin-bottom: 0.8vh; }
+  html.no-grid .movie #mControls .picklist.many button { width: 32%; }
+
+  html.no-grid .memory .stage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  html.no-grid .memory .stage > * + * { margin-top: 1.5vh; }
+  html.no-grid .memory .stage .memGrid.size4 { max-width: 62vh; }
+  html.no-grid .memory .stage .memGrid.size6 { max-width: 96vh; }
+  html.no-grid .memory .stage .memGrid.size9 { max-width: 72vh; }
+  html.no-grid .memory .stage .memGrid.size4 .memTile { width: 46%; height: 26vh; margin: 1vh 1%; }
+  html.no-grid .memory .stage .memGrid.size6 .memTile { width: 31%; height: 26vh; margin: 1vh 1%; }
+  html.no-grid .memory .stage .memGrid.size9 .memTile { width: 31%; height: 18vh; margin: 0.7vh 0.8%; }
+  html.no-grid .memory .stage:not(.revealed) > .btn { width: auto; min-width: 28vw; padding: 1.2vh 3vw; }
+  html.no-grid .memory .stage .memCompare { max-width: 64vh; }
+  html.no-grid .memory .stage .memCompare figure .memTile { height: 22vh; }
+  html.no-grid .memory .stage.revealed .picklist { width: 100%; max-width: 70vw; max-height: 26vh; }
+
+  html.no-grid .who .stage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  html.no-grid .who .stage > * + * { margin-top: 1.6vh; }
+  html.no-grid .who .whoCard { width: 100%; max-width: 72vw; }
+  html.no-grid .who.voting .whoCard { padding: 2vw; min-height: 14vh; }
+  html.no-grid .who .picklist { width: 100%; max-width: 72vw; max-height: 28vh; }
+  html.no-grid .who .row { width: 100%; max-width: 72vw; }
+
+  html.no-grid .timed {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    align-items: center;
+  }
+  html.no-grid .timed > * + * { margin-top: 0; }
+  html.no-grid .timed header { width: 100%; margin-bottom: 2vh; }
+  html.no-grid .timed .timerBox { width: 28%; }
+  html.no-grid .timed .stage { width: 69%; margin-left: 3%; flex: none; }
+}
 </style>
 </head>
 <body>
+<script>(function(){var d=document.documentElement;try{var g=document.createElement("div");g.style.display="grid";if(g.style.display!=="grid")d.className+=(d.className?" ":"")+"no-grid";}catch(_e){d.className+=(d.className?" ":"")+"no-grid";}try{var f=document.createElement("div");f.style.cssText="display:flex;flex-direction:column;row-gap:10px;position:absolute;top:-99px;left:-99px;";f.appendChild(document.createElement("div"));f.appendChild(document.createElement("div"));(document.body||d).appendChild(f);var ok=f.scrollHeight>=5;if(f.parentNode)f.parentNode.removeChild(f);if(!ok)d.className+=(d.className?" ":"")+"no-flex-gap";}catch(_e){d.className+=(d.className?" ":"")+"no-flex-gap";}})();</script>
 <main id="root"><div style="padding:10vh 8vw;text-align:center"><h1>Вечерок</h1><p style="margin-top:1em">Загружаем игры…</p><p id="tvFallback" hidden>Если игра не открывается, попробуйте другой браузер или подключите ноутбук к телевизору по HDMI.</p><p id="tvDiag" style="margin-top:1em;font-size:13px;color:#8a2c24;word-break:break-word" hidden></p></div></main><script>(function(){function showErr(msg){if(window.__vecherokReady)return;var f=document.getElementById("tvFallback");if(f)f.hidden=false;var d=document.getElementById("tvDiag");if(d){d.hidden=false;d.textContent="Ошибка запуска: "+msg+" | "+navigator.userAgent;}}window.onerror=function(m,u,l){showErr(m+(l?" (стр. "+l+")":""));};setTimeout(function(){if(window.__vecherokReady)return;var b=document.getElementById("tvFallback");if(b)b.hidden=false;},5500);})();</script>
 <dialog id="modal" aria-labelledby="heading"><section id="sheet"></section></dialog>
 <div id="toast" role="status" aria-live="polite" hidden></div>
@@ -2399,7 +2535,7 @@ const APP_INFO = {
     const a = arr.slice();
     for (let i = a.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
-      [a[i], a[j]] = [a[j], a[i]];
+      var tmp = a[i]; a[i] = a[j]; a[j] = tmp;
     }
     return a;
   }
@@ -2781,8 +2917,8 @@ const APP_INFO = {
         Math.round(Math.sin(a) * 175 + 60) +
         "px;background:" +
         ["#ffbf00", "#dc2321", "#198683", "#1e419d"][i % 4];
-      document.body.append(p);
-      setTimeout(() => p.remove(), 920);
+      document.body.appendChild(p);
+      setTimeout(() => { if (p.parentNode) p.parentNode.removeChild(p); }, 920);
     }
   }
 
@@ -5842,7 +5978,7 @@ const APP_INFO = {
     }
   }
   if (!localMedia) {
-    if ("serviceWorker" in navigator && window.isSecureContext) {
+    if ("serviceWorker" in navigator && (window.isSecureContext || location.protocol === "https:")) {
       navigator.serviceWorker.addEventListener("message", (e) => {
         if (e.data && e.data.type === "ART_PROGRESS" && e.data.total === artCount)
           updateOffline(e.data.done, e.data.error);

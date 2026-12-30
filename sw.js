@@ -1,5 +1,5 @@
 "use strict";
-var CACHE_NAME = "vecherok-tv-104-core";
+var CACHE_NAME = "vecherok-tv-105-core";
 var ART_CACHE = "vecherok-tv-103-art";
 var ART_TOTAL = 120;
 var CORE_FILES = [
@@ -25,7 +25,12 @@ self.addEventListener("install", function (e) {
     caches.open(CACHE_NAME).then(function (cache) {
       return Promise.all(
         CORE_FILES.map(function (url) {
-          return cache.add(url).catch(function () {});
+          var isDoc = url === "./" || url === "./index.html";
+          return fetch(url, isDoc ? { cache: "no-cache" } : { cache: "default" })
+            .then(function (resp) {
+              if (resp && resp.ok) return cache.put(url, resp);
+            })
+            .catch(function () {});
         })
       );
     }).then(function () {
@@ -57,7 +62,7 @@ self.addEventListener("fetch", function (e) {
   var isHtml = e.request.mode === "navigate" || url.pathname.slice(-1) === "/" || url.pathname.slice(-5) === ".html";
   if (isHtml) {
     e.respondWith(
-      fetch(e.request).then(function (resp) {
+      fetch(e.request, { cache: "no-cache" }).then(function (resp) {
         if (resp && resp.ok && resp.type === "basic") {
           var clone = resp.clone();
           caches.open(CACHE_NAME).then(function (c) {
