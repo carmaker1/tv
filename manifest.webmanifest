@@ -1,0 +1,23 @@
+{
+  "name": "Вечерок · Игры на телевизоре",
+  "short_name": "Вечерок",
+  "description": "Четыре офлайн-игры для компании: КиноРебус, Кто из нас?, Объясни слово и Что изменилось?.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff7e7",
+  "theme_color": "#fff7e7",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "icons/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
