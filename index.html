@@ -6226,8 +6226,7 @@ function pAction(a,b,c){
 }
 
   loadDB();
-  if (db.lastGame==="phrase" && db.phrase.run && db.phrase.run.status==="open" && db.toon.run) category="phrase";
-  phraseHub();
+  renderHome();
   if (!saveOK) toast("Браузер ограничил сохранение. Игра доступна до закрытия страницы."); else if (migrationNotice) toast(migrationNotice);
 })();
 
